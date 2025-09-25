@@ -85,7 +85,7 @@ function Login() {
               width: "100%",
               padding: "10px",
               borderRadius: "8px",
-              border: "1px solid #ccc",
+              border: "1px solid #ccc ",
               boxSizing: "border-box",
             }}
           />
